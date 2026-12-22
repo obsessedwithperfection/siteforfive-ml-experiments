@@ -8,11 +8,11 @@ Experiments that support [SiteForFive.com](https://siteforfive.com), a drag-and-
 |---|---|---|
 | [`section-similarity-testing`](section-similarity-testing) | Compares website sections by layout using matrix similarity measures | Experimental |
 
-
+| Folder | Description | Status |
 |---|---|---|
 | [`html-section-dataset-pipeline`](html-section-dataset-pipeline) | Turns HTML website themes into a dataset of sections: deduplicated HTML files and screenshots. | Experimental |
 
-
+| Folder | Description | Status |
 |---|---|---|
 | [`adjacency-matrix-creation`](adjacency-matrix-creation) | Converts an HTML tree, exported as JSON nodes, into adjacency matrices. | Experimental |
 
