@@ -1,0 +1,23 @@
+{
+    "tag-name": "div",
+    "name": "node1",
+    "position": 0,
+    "children": [
+        {
+            "tag-name": "p",
+            "name": "node2",
+            "position": 1,
+            "parent-tag-name": "div",
+            "parentnode": "node1",
+            "parent-position": 0
+        },
+        {
+            "tag-name": "span",
+            "name": "node3",
+            "position": 2,
+            "parent-tag-name": "div",
+            "parentnode": "node1",
+            "parent-position": 0
+        }
+    ]
+}
